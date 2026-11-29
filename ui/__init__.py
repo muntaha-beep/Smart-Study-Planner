@@ -12,4 +12,5 @@ modules/ and never write SQL:
     schedule_page.py   - saved study sessions
     progress_page.py   - progress tracking
     algorithm_page.py  - algorithm demonstration and analysis
+    settings_page.py   - settings
 """
