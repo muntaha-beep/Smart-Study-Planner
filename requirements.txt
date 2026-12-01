@@ -1,0 +1,8 @@
+# Smart Study Planner & Time Optimizer
+#
+# No third-party packages are needed.
+# The application uses only Python's standard library:
+#   tkinter (windows), sqlite3 (database), datetime, unittest (tests) and a few others.
+#
+# Python 3.9 or newer is recommended (developed and tested with Python 3.12).
+# Tkinter comes with the normal Python installer; see README.md if it is missing.
